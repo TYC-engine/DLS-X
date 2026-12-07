@@ -1,52 +1,117 @@
-# DLS-X
+# ⚡ DLS-X
 ### Digital Logic Simulator X
 
 **From Logic Gates to a Fully Programmable Computer.**
 
-DLS-X gives digital logic simulation a new dimension. Design circuits, build your own processor, experiment with transistor-level electronics and create a fully programmable computer from scratch.
+DLS-X gives digital logic simulation a second life.
 
-### ⚡ Features
-- Advanced Logic Circuit Editor.
-- Transistor-level circuit visualization.
-- Digital components: AND, NAND, OR, NOR, XOR, XNOR, NOT.
-- DFF and TFF flip-flops.
-- CLOCK generator.
-- 8 → 1.8 decoder.
-- Custom circuit connections.
-- Multi-diagram projects.
-- Project saving and loading.
+Design circuits, explore transistor-level electronics, build your own processor and eventually create a fully programmable computer from scratch.
 
-### 🖥️ Build Your Own CPU
-Design your own processor architecture using individual logic components.
+---
 
-Create registers, an ALU, memory, a control unit and eventually a fully programmable CPU.
+## 🚀 Features
 
-### 💾 Memory & BIOS
-Develop your own BIOS using the DLS-X assembly language.
+- **Logic Circuit Editor** — build digital circuits visually.
+- **Transistor Visualization** — inspect circuits at the transistor level.
+- **Digital Components** — create complex logic using fundamental components.
+- **Multi-Diagram Projects** — organize multiple circuit diagrams in one project.
+- **Custom Connections** — connect outputs to inputs.
+- **CPU Development** — design your own processor architecture.
+- **Custom BIOS** — program your processor using a custom assembly language.
 
-Your processor, your instruction set, your rules.
+## 🔌 Components
 
-### 🧩 Modding
-DLS-X is designed to expand beyond its original capabilities.
+| Component | Description |
+|---|---|
+| DFF | D Flip-Flop |
+| TFF | T Flip-Flop |
+| AND / NAND | Logical conjunction |
+| OR / NOR | Logical disjunction |
+| XOR / XNOR | Exclusive OR |
+| NOT | Logical inversion |
+| CLOCK | Clock generator |
+| 8 → 1.8 | Multi-channel decoder |
 
-- **v1.1:** Mod Manager.
-- **v1.5:** Mod Master Workshop.
+## 🖥️ Build Your Own CPU
 
-### 🗺️ Roadmap
+DLS-X aims to let users build a processor from individual digital components.
 
-| Version | Features |
+Planned processor building blocks:
+
+- Registers
+- ALU
+- RAM and ROM
+- Control Unit
+- Instruction Set Architecture
+- BIOS
+
+Your architecture. Your instructions. Your computer.
+
+## 🧩 Modding Support
+
+DLS-X is designed to become expandable through community-created modifications.
+
+| Version | Feature |
+|---|---|
+| 1.1 | Mod Manager |
+| 1.5 | Mod Master Workshop |
+
+## 🗺️ Roadmap
+
+| Version | Development |
 |---|---|
 | 1.0 | Core simulator |
 | 1.1 | Mod Manager |
 | 1.5 | Mod Master |
 | 1.6–2.0 | Interface evolution |
 
-### The Philosophy
-
-Don't just use computers.
-
-**Build the logic that makes them work.**
+*Roadmap features are planned and subject to change.*
 
 ---
 
-*DLS-X — Every transistor matters.*
+## 📚 Documentation
+
+Explore the project's documentation:
+
+| Document | Description |
+|---|---|
+| [Architecture](ARCHITECTURE.md) | Internal architecture and core systems |
+| [Changelog](CHANGELOG.md) | Version history and changes |
+| [Contributing](CONTRIBUTING.md) | How to contribute to DLS-X |
+| [Code of Conduct](CODE_OF_CONDUCT.md) | Community guidelines |
+| [License](LICENSE) | MIT License |
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+You can report bugs, suggest features, improve documentation or help develop new functionality.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
+
+## 📜 License
+
+DLS-X is distributed under the **MIT License**.
+
+See [LICENSE](LICENSE) for details.
+
+---
+
+## 🎯 Philosophy
+
+Don't just use computers.
+
+Understand how they work. Build their logic. Design their architecture.
+
+**From a single transistor to your own computer.**
+
+---
+
+<div align="center">
+
+### DLS-X
+**Every transistor matters.**
+
+</div>
