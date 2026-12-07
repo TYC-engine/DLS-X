@@ -1,0 +1,59 @@
+# Build directories
+build/
+bin/
+obj/
+out/
+dist/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.pdb
+*.ilk
+*.class
+
+# IDE
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.code-workspace
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Debug
+*.log
+*.tmp
+*.dump
+*.core
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.bak
+*.swp
+*.swo
+*~
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Generated project data
+*.cache
+*.lock.tmp
